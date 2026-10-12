@@ -1,0 +1,6 @@
+{
+  "name": "skene-qa-empty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic app without tracking for Skene QA runs"
+}
