@@ -18,6 +18,7 @@ export class ChatService {
   }
 
   sendMessage(text: string): void {
+    analytics.track("probe_gap_event_17321", { text });
     console.log(text);
   }
 }
